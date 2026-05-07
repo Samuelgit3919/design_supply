@@ -82,11 +82,10 @@ export function HeroSection() {
             key={i}
             onClick={() => setActiveImg(i)}
             aria-label={`View image ${i + 1}`}
-            className={`transition-all duration-400 rounded-full ${
-              i === activeImg
+            className={`transition-all duration-400 rounded-full ${i === activeImg
                 ? "h-8 w-2 bg-white"
                 : "h-2 w-2 bg-white/30 hover:bg-white/60"
-            }`}
+              }`}
           />
         ))}
       </div>
@@ -105,7 +104,7 @@ export function HeroSection() {
             >
               <span className="flex h-px w-10 bg-accent-clay" />
               <span className="font-body text-xs font-semibold tracking-[0.22em] uppercase text-accent-clay">
-                Addis Ababa&apos;s Premier Closet Studio
+                Premier Closet Studio
               </span>
             </motion.div>
 
@@ -195,7 +194,7 @@ export function HeroSection() {
             {/* Star reviews */}
             <div className="flex items-center gap-3">
               <div className="flex -space-x-2">
-                {["SM","JO","AT","LP"].map((init, i) => (
+                {["SM", "JO", "AT", "LP"].map((init, i) => (
                   <div
                     key={init}
                     className="h-8 w-8 rounded-full border-2 border-brand-espresso bg-brand-oak flex items-center justify-center text-[10px] font-bold text-white"
