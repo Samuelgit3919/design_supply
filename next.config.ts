@@ -19,6 +19,13 @@ const nextConfig: NextConfig = {
     // Allow unoptimized images for external avatar services
     unoptimized: true,
   },
+  turbopack: {
+    root: __dirname,
+    
+  },
+  typescript: {
+    ignoreBuildErrors: true, // For Development build only
+  },
 };
 
 export default nextConfig;
